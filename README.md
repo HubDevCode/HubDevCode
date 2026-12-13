@@ -5,7 +5,7 @@
 
 <!-- TYPING TEXT -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+HubDevCode+%F0%9F%91%BE;C%2B%2B+%26+Python+developer+%F0%9F%92%BB;Building+Linux+tools+in+Rust+%F0%9F%A6%80;Using+AI+to+code+faster+and+smarter+%F0%9F%A4%96;Ciao%2C+sono+HubDevCode+%F0%9F%87%AE%F0%9F%87%B9" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+HubDevCode+%F0%9F%91%BE;Purpose-driven+Vibecoder+%F0%9F%92%A1;Building+tools+that+solve+real+problems+%F0%9F%9B%A0%EF%B8%8F;AI-assisted+development+%F0%9F%A4%96;Security-minded+Linux+developer+%F0%9F%94%90" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -31,17 +31,23 @@
 
 ## ⚡ About me
 
+I'm a **vibecoder**: I use AI as a development partner to turn ideas into working software. But I don't build just for the sake of writing code. Every project starts with an idea and a real problem I have personally encountered in everyday life — something inconvenient, repetitive or missing that I want to improve with a practical solution.
+
+AI helps me move faster, but it doesn't replace my responsibility for what I build. I go back through the code, test the program, review its behavior and keep refining it instead of blindly accepting generated output. I also have **foundational cybersecurity knowledge**, so I pay attention to security from the design stage. In more serious projects — especially those that communicate over a network — I consider things like input validation, access control, secure communication and safe handling of data.
+
 ```rust
 struct HubDevCode {
     languages: Vec<&'static str>,
     os:        &'static str,
     uses_ai:   bool,
+    focus:     &'static str,
 }
 
 let me = HubDevCode {
     languages: vec!["C++", "Python", "HTML", "C#", "Rust"],
     os:        "Linux",
-    uses_ai:   true, // 🤖 always by my side
+    uses_ai:   true,
+    focus:     "Useful ideas, reviewed code and security-minded development",
 };
 ```
 
@@ -67,12 +73,13 @@ let me = HubDevCode {
 
 ## 🤖 I use Artificial Intelligence
 
-I integrate AI into the way I code to work better and faster:
+I use AI to accelerate development, explore solutions and bring ideas to life — while keeping responsibility for the final result:
 
-- 💡 **Code generation and review** to speed up development
-- 🐛 **Debugging and optimization** of complex problems
-- 📚 **Learning** new languages and technologies (like Rust 🦀)
-- 🧪 **Experimenting** with AI tools in my projects
+- 💡 **Idea-driven projects:** I focus on practical problems I encounter in everyday life.
+- 🤖 **AI-assisted coding:** I use AI to prototype, generate and improve code faster.
+- 🔍 **Review and testing:** I revisit the code, check how the program behaves, debug it and refine it.
+- 🔐 **Security awareness:** I apply my foundational cybersecurity knowledge, paying particular attention to projects that handle data or communicate over a network.
+- 📚 **Continuous learning:** I use every project to improve my skills and explore new technologies.
 
 ## 🚀 Featured projects
 
@@ -119,17 +126,23 @@ I integrate AI into the way I code to work better and faster:
 
 ## ⚡ Chi sono
 
+Sono un **vibecoder**: utilizzo l'intelligenza artificiale come supporto per trasformare le idee in software funzionante. Ma non sviluppo applicazioni tanto per scrivere codice. Ogni progetto nasce da un'idea e da un problema concreto che ho incontrato personalmente nella vita quotidiana: qualcosa di scomodo, ripetitivo o che manca e che vorrei migliorare con una soluzione pratica.
+
+L'AI mi permette di sviluppare più velocemente, ma non sostituisce la mia responsabilità su ciò che realizzo. Ricontrollo il codice, provo il programma, verifico come si comporta e continuo a migliorarlo, senza accettare alla cieca ciò che viene generato. Ho inoltre **conoscenze di base in cybersicurezza**, che cerco di applicare fin dalla progettazione. Nei progetti più seri — soprattutto in quelli che comunicano attraverso una rete — presto attenzione ad aspetti come validazione degli input, controllo degli accessi, comunicazioni sicure e gestione corretta dei dati.
+
 ```rust
 struct HubDevCode {
     linguaggi: Vec<&'static str>,
     sistema:   &'static str,
     usa_ai:    bool,
+    approccio: &'static str,
 }
 
 let io = HubDevCode {
     linguaggi: vec!["C++", "Python", "HTML", "C#", "Rust"],
     sistema:   "Linux",
-    usa_ai:    true, // 🤖 sempre al mio fianco
+    usa_ai:    true,
+    approccio: "Idee utili, codice verificato e attenzione alla sicurezza",
 };
 ```
 
@@ -151,12 +164,13 @@ let io = HubDevCode {
 
 ## 🤖 Uso l'Intelligenza Artificiale
 
-Integro l'AI nel mio modo di programmare per lavorare meglio e più in fretta:
+Uso l'AI per accelerare lo sviluppo, esplorare soluzioni e trasformare le idee in progetti concreti, mantenendo però il controllo sul risultato finale:
 
-- 💡 **Generazione e revisione del codice** per accelerare lo sviluppo
-- 🐛 **Debug e ottimizzazione** di problemi complessi
-- 📚 **Apprendimento** di nuovi linguaggi e tecnologie (come Rust 🦀)
-- 🧪 **Sperimentazione** con strumenti AI nei miei progetti
+- 💡 **Progetti con uno scopo:** parto da problemi pratici che incontro nella vita di tutti i giorni.
+- 🤖 **Programmazione assistita dall'AI:** la utilizzo per prototipare, generare codice e migliorare più rapidamente le soluzioni.
+- 🔍 **Controllo e test:** ricontrollo il codice, verifico il comportamento del programma, correggo gli errori e continuo a perfezionarlo.
+- 🔐 **Attenzione alla sicurezza:** applico le mie conoscenze di base in cybersicurezza, soprattutto nei progetti che gestiscono dati o comunicano tramite rete.
+- 📚 **Apprendimento continuo:** uso ogni progetto per migliorare le mie competenze e sperimentare nuove tecnologie.
 
 ## 🚀 Progetti in evidenza
 
