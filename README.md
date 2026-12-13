@@ -3,7 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24&height=240&section=header&text=HubDevCode&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Linux%20%E2%80%A2%20Rust%20%E2%80%A2%20AI&descSize=20&descAlignY=60" width="100%" />
 </p>
 
-<!-- TYPING TEXT -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+HubDevCode+%F0%9F%91%BE;Purpose-driven+Vibecoder+%F0%9F%92%A1;Building+tools+that+solve+real+problems+%F0%9F%9B%A0%EF%B8%8F;AI-assisted+development+%F0%9F%A4%96;Security-minded+Linux+developer+%F0%9F%94%90" alt="Typing SVG" />
 </p>
@@ -16,14 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sponsors/HubDevCode">
-    <img src="https://img.shields.io/badge/Sponsor-GitHub-DB61A2?logo=github" alt="Sponsor HubDevCode" />
-  </a>
+  <a href="https://github.com/sponsors/HubDevCode"><img src="https://img.shields.io/badge/Sponsor-GitHub-DB61A2?logo=github" alt="Sponsor HubDevCode" /></a>
 </p>
 
-<p align="center">
-  🇬🇧 <b>English</b> (default) &nbsp;|&nbsp; 🇮🇹 <b>Italiano</b> → <i>scroll down / scorri in basso</i>
-</p>
+<p align="center">🇬🇧 <b>English</b> (default) &nbsp;|&nbsp; 🇮🇹 <b>Italiano</b> → <i>scroll down / scorri in basso</i></p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -53,9 +48,7 @@ let me = HubDevCode {
 
 ## 🛠️ My Programming Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,cs,css,php,rust,js,java,lua,linux,git&perline=12" />
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=cpp,python,html,cs,css,php,rust,js,java,lua,linux,git&perline=12" /></p>
 
 | Language | Level | Progress |
 |:---------|:-----:|:---------|
@@ -86,29 +79,40 @@ I use AI to accelerate development, explore solutions and bring ideas to life �
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎛️ <a href="https://github.com/HubDevCode/RoadBoard">RoadBoard</a></h3>
-      An 8 × 8 virtual audio mixing console for Linux built on PipeWire: mix mics, apps and sound cards, route any source to any output, add effects, record, stream over the network and control everything from scripts, MIDI or macro buttons.<br><br>
-      <img src="https://img.shields.io/badge/C%2B%2B-00F0FF?style=flat-square&logo=cplusplus&logoColor=black" />
-      <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+      <h3>🔗 <a href="https://github.com/HubDevCode/Konnekta">Konnekta</a></h3>
+      Connect smartphones and computers securely across platforms. An independent, modular system with its own protocol, ports and apps, built around a Rust daemon on desktop and native mobile apps.<br><br>
+      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌈 <a href="https://github.com/HubDevCode/SynthVis-for-linux">SynthVis-for-linux</a></h3>
-      Fullscreen real-time audio visualizer for Linux, inspired by Synesthesia: 80 reactive scenes, beat-synced transitions, scene blending, autopilot, global effects, presets, playlists and MIDI.<br><br>
-      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
-      <img src="https://img.shields.io/badge/GLSL-7C3AED?style=flat-square&logo=opengl&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+      <h3>🎵 <a href="https://github.com/HubDevCode/Kalulu">Kalulu</a></h3>
+      A modern, lightweight music player for Linux and Windows. Brings together YouTube Music, radio, podcasts, local files and personal services, with a DJ mixer, word-by-word synced lyrics and listening together features.<br><br>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎚️ <a href="https://github.com/HubDevCode/FineTune-Linux">FineTune-Linux</a></h3>
-      Per-app volume control, boost up to 4×, routing to different speakers, EQ and headphone correction. Lives in your system tray. Built for PipeWire.<br><br>
-      <img src="https://img.shields.io/badge/Python-FF00E5?style=flat-square&logo=python&logoColor=white" />
+      <h3>🎛️ <a href="https://github.com/HubDevCode/RoadBoard">RoadBoard</a></h3>
+      An 8 × 8 virtual audio mixing console for Linux, built on PipeWire. Mix microphones, applications and sound cards, route sources to any output, add effects, record and stream audio over the network.<br><br>
+      <img src="https://img.shields.io/badge/C%2B%2B-00F0FF?style=flat-square&logo=cplusplus&logoColor=black" />
       <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
     </td>
     <td width="50%" valign="top">
+      <h3>🎚️ <a href="https://github.com/HubDevCode/FineTune-Linux">FineTune-Linux</a></h3>
+      A Linux port of FineTune for macOS. Control every app's volume independently, boost quiet apps up to 4×, route audio to different speakers, and shape your sound with EQ and headphone correction.<br><br>
+      <img src="https://img.shields.io/badge/Python-FF00E5?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌈 <a href="https://github.com/HubDevCode/SynthVis-for-linux">SynthVis-for-linux</a></h3>
+      A fullscreen audio visualizer for Linux that turns system audio into real-time reactive visuals, with 80 scenes, beat-synced transitions, scene blending, global effects, presets, playlists and MIDI support.<br><br>
+      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
+      <img src="https://img.shields.io/badge/GLSL-7C3AED?style=flat-square&logo=opengl&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/HubDevCode/claude-desktop-bridge">claude-desktop-bridge</a></h3>
-      Shows your Linux desktop in a browser tab (wayvnc + noVNC) so the Claude in Chrome extension can control it with mouse and keyboard. Tested on Hyprland.<br><br>
+      Show your Linux desktop in a browser tab using wayvnc and noVNC, allowing the Claude in Chrome extension to interact with it using mouse and keyboard. Tested on Hyprland.<br><br>
       <img src="https://img.shields.io/badge/HTML-7C3AED?style=flat-square&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/AI-00F0FF?style=flat-square&logo=anthropic&logoColor=black" />
     </td>
@@ -177,29 +181,40 @@ Uso l'AI per accelerare lo sviluppo, esplorare soluzioni e trasformare le idee i
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎛️ <a href="https://github.com/HubDevCode/RoadBoard">RoadBoard</a></h3>
-      Mixer audio virtuale 8 × 8 per Linux basato su PipeWire: mixa microfoni, applicazioni e schede audio, invia ogni sorgente a qualsiasi uscita, aggiungi effetti, registra, trasmetti l'audio in rete e controlla tutto da script, MIDI o pulsanti macro.<br><br>
-      <img src="https://img.shields.io/badge/C%2B%2B-00F0FF?style=flat-square&logo=cplusplus&logoColor=black" />
-      <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+      <h3>🔗 <a href="https://github.com/HubDevCode/Konnekta">Konnekta</a></h3>
+      Collega smartphone e computer in modo sicuro e multipiattaforma. È un sistema autonomo e modulare, con protocollo, porte e applicazioni propri: un daemon Rust sul computer e app native per dispositivi mobili.<br><br>
+      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌈 <a href="https://github.com/HubDevCode/SynthVis-for-linux">SynthVis-for-linux</a></h3>
-      Visualizzatore audio a schermo intero per Linux, ispirato a Synesthesia: 80 scene reattive in tempo reale, transizioni a tempo di beat, fusione delle scene, autopilota, effetti globali, preset, playlist e MIDI.<br><br>
-      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
-      <img src="https://img.shields.io/badge/GLSL-7C3AED?style=flat-square&logo=opengl&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+      <h3>🎵 <a href="https://github.com/HubDevCode/Kalulu">Kalulu</a></h3>
+      Un lettore musicale moderno, leggero e completo per Linux e Windows. Riunisce YouTube Music, radio, podcast, file locali e servizi personali, con DJ mixer, testi sincronizzati parola per parola e funzionalità di ascolto insieme.<br><br>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎚️ <a href="https://github.com/HubDevCode/FineTune-Linux">FineTune-Linux</a></h3>
-      Volume per singola applicazione, boost fino a 4×, routing su altoparlanti diversi, equalizzatore e correzione per cuffie. Vive nella system tray. Fatto per PipeWire.<br><br>
-      <img src="https://img.shields.io/badge/Python-FF00E5?style=flat-square&logo=python&logoColor=white" />
+      <h3>🎛️ <a href="https://github.com/HubDevCode/RoadBoard">RoadBoard</a></h3>
+      Mixer audio virtuale 8 × 8 per Linux basato su PipeWire. Permette di mixare microfoni, applicazioni e schede audio, instradare le sorgenti verso qualsiasi uscita, aggiungere effetti, registrare e trasmettere audio in rete.<br><br>
+      <img src="https://img.shields.io/badge/C%2B%2B-00F0FF?style=flat-square&logo=cplusplus&logoColor=black" />
       <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
     </td>
     <td width="50%" valign="top">
+      <h3>🎚️ <a href="https://github.com/HubDevCode/FineTune-Linux">FineTune-Linux</a></h3>
+      Porting per Linux di FineTune per macOS. Permette di controllare separatamente il volume di ogni applicazione, aumentarlo fino a 4×, instradare l'audio verso altoparlanti diversi e personalizzare il suono con equalizzatore e correzione per cuffie.<br><br>
+      <img src="https://img.shields.io/badge/Python-FF00E5?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/PipeWire-00F0FF?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌈 <a href="https://github.com/HubDevCode/SynthVis-for-linux">SynthVis-for-linux</a></h3>
+      Visualizzatore audio a schermo intero per Linux che trasforma l'audio del sistema in visualizzazioni reattive in tempo reale, con 80 scene, transizioni a tempo di beat, fusione delle scene, effetti globali, preset, playlist e supporto MIDI.<br><br>
+      <img src="https://img.shields.io/badge/Rust-FF00E5?style=flat-square&logo=rust&logoColor=white" />
+      <img src="https://img.shields.io/badge/GLSL-7C3AED?style=flat-square&logo=opengl&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/HubDevCode/claude-desktop-bridge">claude-desktop-bridge</a></h3>
-      Mostra il desktop Linux in una scheda del browser (wayvnc + noVNC) per controllarlo con l'estensione Claude in Chrome. Testato su Hyprland.<br><br>
+      Mostra il desktop Linux in una scheda del browser usando wayvnc e noVNC, permettendo all'estensione Claude in Chrome di interagirci con mouse e tastiera. Testato su Hyprland.<br><br>
       <img src="https://img.shields.io/badge/HTML-7C3AED?style=flat-square&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/AI-00F0FF?style=flat-square&logo=anthropic&logoColor=black" />
     </td>
